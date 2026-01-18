@@ -13,12 +13,12 @@ export default function ConsumerLogin() {
                 <div>
                     <label htmlFor="username" className="text-gray-700 font-bold">Mobile Number:</label>
                     <br />
-                    <input type="mobilenumber" id="mobileNumber" name="mobileNumber" required  className="outline-0 px-5 py-2 bg-gray-100" placeholder="Enter Your Mobile Number"/>
+                    <input type="mobilenumber" id="mobileNumber" name="mobileNumber" required  className="outline-0 px-5 py-2 w-full bg-gray-100" placeholder="Enter Your Mobile Number"/>
                 </div>
                 <div>
                     <label htmlFor="password" className="text-gray-700 font-bold">OTP:</label>
                     <br />
-                    <input type="text" id="OTP" name="OTP" required className="outline-0 px-5 py-2 bg-gray-100" placeholder="Enter your OTP"/>
+                    <input type="text" id="OTP" name="OTP" required className="outline-0 px-5 w-full py-2 bg-gray-100" placeholder="Enter your OTP"/>
                 </div>
                 <button type="submit" className="p-2 bg-purple-500 text-xl text-white font-bold rounded-md drop-shadow-md hover:bg-purple-600">Login</button>
                 <p className="text-sm text-center pt-2  pb-3">

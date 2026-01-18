@@ -14,12 +14,12 @@ export default function WorkerLogin() {
                 <div>
                     <label htmlFor="username" className="text-gray-700 font-bold">Username:</label>
                     <br />
-                    <input type="text" id="username" name="username" required  className="outline-0 px-5 py-2 bg-gray-100" placeholder="Enter your username"/>
+                    <input type="text" id="username" name="username" required  className="outline-0 px-5 py-2 w-full bg-gray-100" placeholder="Enter your username"/>
                 </div>
                 <div>
                     <label htmlFor="password" className="text-gray-700 font-bold">Password:</label>
                     <br />
-                    <input type="password" id="password" name="password" required className="outline-0 px-5 py-2 bg-gray-100" placeholder="Enter your password"/>
+                    <input type="password" id="password" name="password" required className="outline-0 px-5 py-2 w-full bg-gray-100" placeholder="Enter your password"/>
                 </div>
                 
                 {/* <Link to="/workerDashboard"> */}
